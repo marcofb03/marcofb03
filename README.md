@@ -17,7 +17,7 @@
 
 | Project                                                                           | What it is                                                                                                                                                                                                                                                                                                       |
 | --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **[open-holter](https://github.com/marcofb03/open-holter)**                       | Open-source long-term ECG monitor from a €90 Polar H10 chest strap, an Android phone and open analysis code. Kotlin recorder app + Python pipeline for beat detection, ectopic-beat flagging and artefact rejection. Built because commercial long-term Holters are expensive and rarely give you your raw data. |
+| **[open-holter](https://github.com/marcofb03/open-holter)**                       | Open-source long-term ECG monitor. A Polar H10 chest strap and an Android phone record your heart for weeks, with one-tap symptom markers, doctor-ready PDF reports and full ownership of your raw data. Not a medical device. |
 | **[Local AI](https://github.com/marcofb03/local-ai)** | Your own private AI assistant, right on your phone. Chat or just talk to it, even in airplane mode. Free, no account. |
 
 ---
